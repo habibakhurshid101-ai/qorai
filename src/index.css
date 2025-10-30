@@ -1,0 +1,13 @@
+@import "tailwindcss";
+/* src/index.css */
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.bg-shared {
+  background: radial-gradient(circle at top left, #041627, #02111b 80%);
+  color: white;
+  min-height: 100vh;
+}
