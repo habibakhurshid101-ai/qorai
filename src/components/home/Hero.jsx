@@ -56,7 +56,7 @@ const Hero = () => {
             <img
               src="img-1.png"
               alt="AI Chat App"
-              className="w-full rounded-2xl shadow-[0_0_30px_rgba(89,172,119,0.4)] border border-[#0f2830]"
+              className="w-full rounded-2xl border border-[#0f2830]"
             />
           </div>
 

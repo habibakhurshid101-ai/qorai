@@ -146,4 +146,21 @@ export const plans = [
       ],
     },
   ];
-
+export const positions = [
+  {
+    title: "AI Engineer",
+    desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis.",
+  },
+  {
+    title: "Frontend Developer",
+    desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis.",
+  },
+  {
+    title: "Customer Success Specialist",
+    desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis.",
+  },
+  {
+    title: "Marketing & Growth Manager",
+    desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis.",
+  },
+];
